@@ -1,0 +1,35 @@
+# Regras extras para o gitleaks (testado na versão 8.30.1), somadas às padrão.
+# As padrão não reconheceram dois casos comuns em projetos web:
+# 1. URL de webhook do Discord colada no código;
+# 2. segredo escrito como valor padrão de variável de ambiente,
+#    por exemplo process.env.API_TOKEN || "valor-real".
+# Uso: gitleaks git --redact -c gitleaks-segredos-extra.toml <pasta-do-repo>
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "discord-webhook-url"
+description = "URL de webhook do Discord com token"
+regex = '''https://(?:ptb\.|canary\.)?discord(?:app)?\.com/api/webhooks/\d{17,20}/[\w-]{60,80}'''
+keywords = ["discord"]
+
+[[rules]]
+id = "segredo-como-valor-padrao-js"
+description = "Segredo escrito como fallback de process.env (|| ou ??)"
+regex = '''process\.env\.[A-Z0-9_]*(?:SECRET|TOKEN|KEY|PASS|PASSWORD|WEBHOOK|CREDENTIAL)[A-Z0-9_]*\s*(?:\|\||\?\?)\s*['"`]([^'"`\s]{8,})['"`]'''
+secretGroup = 1
+keywords = ["process.env"]
+
+[[rules]]
+id = "segredo-como-valor-padrao-py"
+description = "Segredo escrito como padrão de os.getenv / os.environ.get"
+regex = '''os\.(?:getenv|environ\.get)\(\s*['"][A-Z0-9_]*(?:SECRET|TOKEN|KEY|PASS|PASSWORD|WEBHOOK|CREDENTIAL)[A-Z0-9_]*['"]\s*,\s*['"]([^'"\s]{8,})['"]'''
+secretGroup = 1
+keywords = ["getenv", "environ"]
+
+# Valor de exemplo não é segredo (ex.: os.getenv("X", "PREENCHA_AQUI")).
+[[allowlists]]
+description = "valores de exemplo"
+regexTarget = "secret"
+regexes = ['''(?i)^(preench|cole[_-]?aqui|your[_-]|seu[_-]|changeme|placeholder|example|exemplo|xxx|dev-key|test)|\.(json|pem|key|txt)$''']
