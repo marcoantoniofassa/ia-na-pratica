@@ -23,6 +23,7 @@ Escolha uma tarefa, copie o pedido e confira o resultado. Há um caminho sem ins
 | Ouvir um documento inteiro em vez de ler | [Documento em áudio](guias/pdf-falado.md) | Leitura palavra por palavra com voz natural, conferida, pronta para o WhatsApp. |
 | Achar programa gratuito de código aberto que funciona | [41 projetos com o link conferido](recursos/projetos-codigo-aberto-testados.md) | Lista por uso, com a licença de cada um e a data da conferência. |
 | Saber se alguma senha ou token vazou no GitHub | [Procurar segredos](prompts/procurar-segredos-no-github.md) | Lista de segredos expostos na organização e nas contas pessoais do time, sem mostrar o valor. |
+| Descobrir quais testes do sistema podem ser apagados | [Cortar testes de vaidade](prompts/cortar-testes-de-vaidade.md) | Testes que contam a história de um cliente e a lista dos repetidos, com prova. |
 
 **Primeira vez aqui?** Comece por organizar um pedido. Não exige terminal, instalação nem acesso ao seu computador.
 
