@@ -71,7 +71,7 @@ Para cada alerta de scanner, confira:
 5. Quais controles existentes impedem ou limitam o efeito.
 6. Qual impacto concreto foi demonstrado e qual fato ainda falta.
 
-Separe dependências de desenvolvimento, build e runtime. Deduplicate avisos da mesma causa. Contagem de pacotes afetados não equivale a quantidade de brechas abertas. Dependência vulnerável, tag mutável, firewall desligado ou runtime fora de suporte, isoladamente, não comprovam invasão nem exploração no produto.
+Separe dependências de desenvolvimento, build e runtime. Agrupe avisos da mesma causa. Contagem de pacotes afetados não equivale a quantidade de brechas abertas. Dependência vulnerável, tag mutável, firewall desligado ou runtime fora de suporte, isoladamente, não comprovam invasão nem exploração no produto.
 
 Use as categorias e o esquema oficial da skill: `confirmed`, `needs_validation` e `rejected`. Atribua severidade apenas a achados confirmados, limitada ao impacto demonstrado. Mantenha melhorias preventivas em seção própria. Nunca marque como confirmado algo que depende de uma configuração de produção não observada.
 

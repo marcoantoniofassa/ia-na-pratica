@@ -27,8 +27,9 @@ Chave gratuita tem limite por minuto e por dia: use --paralelo 1; em 429 o scrip
 import argparse, base64, difflib, io, json, os, re, subprocess, sys, threading, time, unicodedata, urllib.error, urllib.request, wave
 from concurrent.futures import ThreadPoolExecutor
 
-# US$ por 1M tokens de audio de saida ate 31/12/2026 (dobra em 2027): conferir na pagina de precos
-PRECO = {"gemini-3.8-flash-tts": 9.00, "gemini-3.8-flash-lite-tts": 6.00}
+# US$ por 1M tokens de audio de saida; o Google dobra em 01/01/2027: conferir na pagina de precos
+PRECO = {m: p * (2 if time.localtime().tm_year >= 2027 else 1)
+         for m, p in {"gemini-3.8-flash-tts": 9.00, "gemini-3.8-flash-lite-tts": 6.00}.items()}
 # --idioma: (nome pro estilo da voz, idioma do whisper). Fora da lista, o whisper detecta sozinho.
 IDIOMAS = {"pt-BR": ("Brazilian Portuguese", "pt"), "pt-PT": ("European Portuguese", "pt"),
            "en": ("English", "en"), "es": ("Spanish", "es"), "fr": ("French", "fr"), "it": ("Italian", "it"), "de": ("German", "de")}

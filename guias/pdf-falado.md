@@ -73,7 +73,7 @@ Instale a skill pdf-falado do repositório https://github.com/marcoantoniofassa/
 
 ## Antes de enviar um documento
 
-No uso gratuito (tela do AI Studio ou chave sem faturamento), o Google pode usar o texto enviado para melhorar os próprios produtos, e revisores humanos podem ler trechos ([termos da API Gemini](https://ai.google.dev/gemini-api/terms)). Para documento sigiloso, use uma chave com faturamento. Em novembro de 2026, custava cerca de US$ 0,014 por minuto de áudio ([preços](https://ai.google.dev/gemini-api/docs/pricing)).
+No uso gratuito (tela do AI Studio ou chave sem faturamento), o Google pode usar o texto enviado para melhorar os próprios produtos, e revisores humanos podem ler trechos ([termos da API Gemini](https://ai.google.dev/gemini-api/terms)). Para documento sigiloso, use uma chave com faturamento. Custa cerca de US$ 0,014 por minuto de áudio até 31/12/2026 e US$ 0,027 a partir de 01/01/2027 ([preços](https://ai.google.dev/gemini-api/docs/pricing)).
 
 ## O que foi testado
 
