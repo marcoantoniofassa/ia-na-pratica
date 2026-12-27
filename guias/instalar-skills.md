@@ -40,4 +40,4 @@ sem verificar. Não instale outras ferramentas por consequência.
 
 Peça: “Use explicar-projeto para explicar esta pasta, sem alterar arquivos.” Verifique se a skill foi carregada, se a resposta cita o material consultado e se desconhecidos ficaram explícitos. Uma pasta instalada não prova que o agente a carregou.
 
-A instalação da [security-audit da Cloudflare](auditoria-seguranca.md) é separada e tem outros requisitos. Não substitua a skill oficial pelas três skills desta coleção.
+A instalação da [security-audit da Cloudflare](auditoria-seguranca.md) é separada e tem outros requisitos. Não substitua a skill oficial pelas skills desta coleção.

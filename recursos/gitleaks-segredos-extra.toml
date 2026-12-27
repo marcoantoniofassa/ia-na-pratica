@@ -32,4 +32,4 @@ keywords = ["getenv", "environ"]
 [[allowlists]]
 description = "valores de exemplo"
 regexTarget = "secret"
-regexes = ['''(?i)^(preench|cole[_-]?aqui|your[_-]|seu[_-]|changeme|placeholder|example|exemplo|xxx|dev-key|test)|\.(json|pem|key|txt)$''']
+regexes = ['''(?i)^(preench|cole[_-]?aqui|valor-real$|your[_-]|seu[_-]|changeme|placeholder|example|exemplo|xxx|dev-key|test)|\.(json|pem|key|txt)$''']

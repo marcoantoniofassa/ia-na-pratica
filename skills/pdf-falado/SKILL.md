@@ -1,6 +1,6 @@
 ---
 name: pdf-falado
-description: Transformar um documento (PDF, Word ou texto) em áudio com voz natural, lido palavra por palavra e conferido por transcrição. Use quando alguém precisa ouvir um texto inteiro, sem resumo, no fone ou no WhatsApp. Motores: Gemini (melhor voz, chave da API), VoxCPM2 (local, natural, clona ou cria voz) e Kokoro (local, rápido); exige Python, ffmpeg e whisper.cpp.
+description: Transformar um documento (PDF, Word ou texto) em áudio com voz natural, lido palavra por palavra e conferido por transcrição. Use quando alguém precisa ouvir um texto inteiro, sem resumo, no fone ou no WhatsApp. Tem três motores, Gemini (melhor voz, chave da API), VoxCPM2 (local, natural, clona ou cria voz) e Kokoro (local, rápido); exige Python, ffmpeg e whisper.cpp.
 license: MIT
 ---
 
@@ -58,4 +58,4 @@ Informe duração, quantos parágrafos passaram na conferência e o custo. Não 
 
 ## Custo e voz
 
-VoxCPM2: sem custo, a voz é a da referência ou da descrição; em teste cego no português do Brasil empatou com o melhor modelo local não comercial. Kokoro: sem custo, voz `pm_alex` em português (`--voz pf_dora` para voz feminina); fala também inglês, espanhol, francês e italiano. Gemini, padrão: `gemini-3.8-flash-tts`, voz Charon, 8% mais rápido. Em novembro de 2026, com faturamento, custava cerca de US$ 0,014 por minuto de áudio; `--modelo gemini-3.8-flash-lite-tts` sai cerca de 24% mais barato. Os preços mudam: confira a [página oficial](https://ai.google.dev/gemini-api/docs/pricing). Outras vozes: `--voz` com um nome da [documentação de TTS](https://ai.google.dev/gemini-api/docs/speech-generation).
+VoxCPM2: sem custo, a voz é a da referência ou da descrição; em teste cego no português do Brasil empatou com o melhor modelo local não comercial. Kokoro: sem custo, voz `pm_alex` em português (`--voz pf_dora` para voz feminina); fala também inglês, espanhol, francês e italiano. Gemini, padrão: `gemini-3.8-flash-tts`, voz Charon, 8% mais rápido. Com faturamento, custa cerca de US$ 0,014 por minuto de áudio até 31/12/2026 e US$ 0,027 a partir de 01/01/2027; `--modelo gemini-3.8-flash-lite-tts` sai um terço mais barato. Os preços mudam: confira a [página oficial](https://ai.google.dev/gemini-api/docs/pricing). Outras vozes: `--voz` com um nome da [documentação de TTS](https://ai.google.dev/gemini-api/docs/speech-generation).
